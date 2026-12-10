@@ -42,7 +42,7 @@ I am an undergraduate student at **Ajou University**, double-majoring in **Digit
 * **Grounding:** Split the roles so Gemini picks *who* a description refers to while YOLO11 + ByteTrack measure *where* in every frame; split tracks at FFmpeg-detected shot cuts so IDs never jump between people, and let the vertical reframe follow one person across shots.
 * **Evaluation & cost:** Built an oracle-based harness comparing immediate execution vs. negotiation, and a budget guard with response caching to cap LLM spending.
 
-**Result** — Task success rose from **94% to 100%**, and over-masking on an ambiguous instruction dropped from **59s to 0s** with a single question. **Encouragement Award (joint 3rd place)**.
+**Result** — Task success rose from **94% to 100%**, and over-masking on an ambiguous instruction dropped from **59s to 0s** with a single question. **2026-2 AJOU SOFTCON Encouragement Award (joint 3rd place)**.
 
 <br/>
 
@@ -150,7 +150,7 @@ I am an undergraduate student at **Ajou University**, double-majoring in **Digit
 ## 🏆 Awards & Presentations
 
 * **Hyundai AutoEver Barrier-Free Contest** — Finalist (Top 7 Teams), *Scene Talk!*
-* **Ajou University SW-Centered University 2026-2 Media Project** — Encouragement Award, ranked **joint 3rd**, *CutPilot*
+* **2026-2 AJOU SOFTCON** — Encouragement Award, ranked **joint 3rd**, *CutPilot*
 * **KCGS 2026** — Oral Presentation, *Preset-Based Patchwise Decomposition of Facial Deformation Bases for 3D Avatar Expression Transfer*
 * **JCCI 2026** — Poster Presentation, *Unsupervised Crack Detection via Diffusion-based Saliency Verification*
 * **Google–Ajou University AI Capstone Design Competition** — Excellence Award, ranked **5th out of 64 teams**

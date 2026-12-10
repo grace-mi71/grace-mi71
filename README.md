@@ -150,7 +150,7 @@ I am an undergraduate student at **Ajou University**, double-majoring in **Digit
 ## 🏆 Awards & Presentations
 
 * **Hyundai AutoEver Barrier-Free Contest** — Finalist (Top 7 Teams), *Scene Talk!*
-* **2026-2 AJOU SOFTCON** — Encouragement Award, ranked **joint 3rd**, *CutPilot*
+* **2026-2 AJOU SOFTCON** — Encouragement Award, ranked **3rd**, *CutPilot*
 * **KCGS 2026** — Oral Presentation, *Preset-Based Patchwise Decomposition of Facial Deformation Bases for 3D Avatar Expression Transfer*
 * **JCCI 2026** — Poster Presentation, *Unsupervised Crack Detection via Diffusion-based Saliency Verification*
 * **Google–Ajou University AI Capstone Design Competition** — Excellence Award, ranked **5th out of 64 teams**
